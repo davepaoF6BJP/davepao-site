@@ -106,3 +106,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ochre);outline-offset
 .icon{background:var(--navy);border:0;color:#fff;width:44px;height:44px}
 .icon:hover,.icon:focus-visible{background:var(--ochre);color:#fff}
 .social{gap:12px!important}.social .icon+.icon{margin-left:12px}
+.social a.icon{margin:0 12px 0 0!important}.social a.icon:last-child{margin-right:0!important}.nav nav{gap:28px}
