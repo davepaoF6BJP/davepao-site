@@ -107,3 +107,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--ochre);outline-offset
 .icon:hover,.icon:focus-visible{background:var(--ochre);color:#fff}
 .social{gap:12px!important}.social .icon+.icon{margin-left:12px}
 .social a.icon{margin:0 12px 0 0!important}.social a.icon:last-child{margin-right:0!important}.nav nav{gap:28px}
+/* Dec 4 (3): blog index rows, title over subtitle, internal links */
+.row{grid-template-columns:44px 1fr 110px;align-items:start}
+.row .rt{display:block}.row .rt b{display:block}
+.row .rs{display:block;margin-top:4px;color:var(--ink2);font-size:15px}
+.rm,.fc{align-self:start;padding-top:4px;white-space:nowrap}
+.fc{grid-column:3}
+@media(max-width:860px){.row{grid-template-columns:38px 1fr}.rm,.fc{grid-column:2;grid-row:2;text-align:left;padding-top:0}}
+.soon{opacity:1}.soon .rt b{color:#6c7480}
