@@ -37,3 +37,12 @@ A web search found no page linking to a specific davepao.com post: LinkedIn post
 
 ## Navigation (changed 4 Dec on Dave's request)
 Top menu is now: Home (/), The Idea (/#idea), Research (/#roadmap), Collaborate (/#collaborate). "Get in touch" is removed; the email address stays in the About section. The Why, The How and The What are no longer menu items. They are still on the page inside Research: the three roadmap cards link to Part 1, 2 and 3 of the blog index. For old-URL mapping, any old section-level target previously proposed as /#why, /#how or /#what stays valid as an in-page anchor, and the old /posts maps to /#roadmap if it is not kept as its own page.
+
+## Blogs 1 to 6: built as internal pages (4 Dec 2026)
+Paths (each a real page in this repo, wording PROVISIONAL until checked against the master document):
+- 01 /make-the-ehr-better-a-video-introduction/ (kept old path)
+- 02 /the-overarching-potential-of-the-ehr/ (kept old path, title now "The extraordinary potential of the EHR")
+- 03 /the-shadow-of-digital-transformation/ (new, clean path)
+- 04 /the-digital-clinical-disconnect-copy/ (kept old path including "-copy"; a clean /the-digital-clinical-disconnect/ is the alternative if Dave prefers)
+- 05 /but-the-ehr-interface-dominates/ (kept old path, title now "The EHR interface now dominates")
+- 06 /technological-determinism/ (kept old path)
