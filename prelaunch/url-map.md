@@ -34,3 +34,6 @@ Rule from Dave: keep the old path where a post is rewritten or has a direct succ
 
 ## External links
 A web search found no page linking to a specific davepao.com post: LinkedIn post, infogr8 interview, RCA pages, Design Science, Medium and PMLive were fetched and none contained a davepao.com path (limited check; it cannot see every backlink). Search Console on the old site would give a fuller list if Dave has it.
+
+## Navigation (changed 4 Dec on Dave's request)
+Top menu is now: Home (/), The Idea (/#idea), Research (/#roadmap), Collaborate (/#collaborate). "Get in touch" is removed; the email address stays in the About section. The Why, The How and The What are no longer menu items. They are still on the page inside Research: the three roadmap cards link to Part 1, 2 and 3 of the blog index. For old-URL mapping, any old section-level target previously proposed as /#why, /#how or /#what stays valid as an in-page anchor, and the old /posts maps to /#roadmap if it is not kept as its own page.
