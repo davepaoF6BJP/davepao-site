@@ -98,3 +98,10 @@ a.row:hover{background:rgba(181,83,42,.07)}
 .icon{display:inline-grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--ink);border-radius:50%;color:var(--ink);text-decoration:none;transition:.15s}
 .icon:hover,.icon:focus-visible{background:var(--navy);border-color:var(--navy);color:#fff}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+
+/* Dec 4 (2): single-line band items, rust-on-navy blog numbers, cleaner icons */
+@media(min-width:1040px){.strip-in{grid-template-columns:auto auto auto auto!important;justify-content:space-between;gap:24px}.strip span{white-space:nowrap}}
+@media(min-width:861px) and (max-width:1039px){.strip-in{grid-template-columns:1fr 1fr!important}.strip span{white-space:nowrap}}
+.rn{display:inline-grid;place-items:center;justify-self:start;min-width:38px;height:28px;padding:0 6px;background:var(--navy);color:var(--rust-on-navy);border-radius:4px;font-size:13px;letter-spacing:.04em}
+.icon{background:var(--navy);border:0;color:#fff;width:44px;height:44px}
+.icon:hover,.icon:focus-visible{background:var(--ochre);color:#fff}
