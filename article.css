@@ -45,7 +45,7 @@ sup.cite a:hover,sup.cite a:focus-visible{background:rgba(181,83,42,.12);text-de
 .ref-list a{color:var(--ochre);font-weight:500}
 .post-pager{margin-top:56px;padding-top:32px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .pager-card{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:var(--navy);color:#fff;border-radius:8px;text-decoration:none;border:1px solid var(--navy)}
-.pager-card:hover{background:#1b3150}
+.pager-card:hover{background:#24374f}
 .pager-dir{font:600 12px Inter,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--rust-on-navy)}
 .pager-title{font:500 19px/1.25 "Source Serif 4",Georgia,serif}
 .pager-sub{font:400 13px Inter,sans-serif;color:#e3e8f0}
