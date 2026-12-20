@@ -21,7 +21,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261217b">
-<style>.strip span.output-text{white-space:normal}.about-portrait{max-width:min(100%,230px);width:100%;height:auto;margin-top:24px;border-radius:12px}.new-hero-portrait img{aspect-ratio:854/928;height:auto;object-fit:contain;border-radius:12px}</style></head>
+<style>.about-portrait{max-width:min(100%,230px);width:100%;height:auto;margin-top:24px;border-radius:12px}.new-hero-portrait img{aspect-ratio:854/928;height:auto;object-fit:contain;border-radius:12px}
+.research-glance{padding:0}
+.research-glance .strip-in{grid-template-columns:repeat(4,minmax(0,1fr))!important;justify-content:normal;row-gap:18px}
+.research-glance .strip-in h2{grid-column:1/-1;margin:0;color:var(--rust-on-navy);font:600 13px/1.35 Inter,system-ui,sans-serif}
+.research-glance .strip span{display:block;white-space:normal}
+.glance-detail{padding-top:32px;padding-bottom:32px}
+.glance-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px;padding:26px 0}
+.glance-block+.glance-block{border-top:1px solid var(--line)}
+.glance-block h3{font-size:22px}
+.glance-block p{margin:0;max-width:65ch}
+.glance-block .def{margin:14px 0 0;padding:4px 0 4px 20px;font:italic 400 21px/1.45 "Source Serif 4",Georgia,serif;max-width:60ch}
+@media(max-width:860px){.research-glance .strip-in{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:680px){.glance-detail{padding-top:14px;padding-bottom:14px}.glance-block{grid-template-columns:1fr;gap:10px;padding:22px 0}}
+@media(max-width:560px){.research-glance .strip-in{grid-template-columns:minmax(0,1fr)!important;row-gap:20px}.research-glance{scroll-margin-top:99px}}
+</style></head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
 <header class="nav"><a class="brand" href="#top">Dr Dave Pao</a>
@@ -30,27 +44,34 @@
 <section class="hero wrap">
  <div class="hero-text">
   <p class="eyebrow hero-eyebrow">DOCTOR WITH A PhD IN DESIGN · 2026</p>
-  <h1>EHR interfaces should support how clinicians <em>think</em>.</h1>
+  <h1>EHR interfaces that support how clinicians <em>think</em>&mdash;not just what they <em>do</em>.</h1>
   <p class="lede"><span class="edit">Needs edit</span> I am a doctor who became a designer. My PhD argues that the electronic health record has to support clinical reasoning, not only record clinical activity. The result: A design framework for clinical sense-making in EHR interfaces.</p>
-  <p class="cta"><a class="btn" href="#roadmap">Read the research</a><a class="btn ghost" href="mailto:davepao@gmail.com">Collaborate with me</a></p>
  </div>
  <figure class="portrait new-hero-portrait"><img src="img/dave-pao-hero-ohno.jpg" alt="Dave Pao thinking, with one hand covering an eye." width="854" height="928"><figcaption>Dr Dave Pao, circa 2012</figcaption></figure>
 </section>
 
-<section class="strip"><div class="wrap strip-in">
- <div><b>Doctor</b><span>Sexual health and HIV medicine</span></div>
- <div><b>Designer</b><span>PhD in Design, Royal College of Art</span></div>
- <div><b>Methods</b><span>Research through design;<br>prototyping; visualisation</span></div>
- <div><b>Outputs</b><span class="output-text">Longitudinal narrative coherence;<br>A design framework for clinical sense-making in EHR interfaces</span></div>
-</div></section>
-
-<section id="idea" class="wrap two">
- <div><p class="eyebrow">The Idea</p><h2>Designed for how clinicians think—not just what they do</h2></div>
- <div class="prose idea">
-  <p><span class="edit">Needs edit</span> Contemporary EHR interfaces are mis-specified at the level of design. They are built around what clinicians do, the orders, notes and results they produce, rather than how clinicians think.</p>
-  <p>The principal idea in this research is <strong>longitudinal narrative coherence</strong>:</p>
-  <blockquote class="def">“The capacity of an interface to sustain understanding of a patient’s evolving story across time, data sources and clinical authorship, without compensatory mental reconstruction.”</blockquote>
-  <p><span class="edit">Needs edit</span> The research offers a transdisciplinary language that connects clinical practice with the people who design, build and buy EHR systems. The audience includes clinicians, EHR designers, EHR vendors, procurement teams, visualisation specialists and academics.</p>
+<section id="idea" class="research-glance" aria-labelledby="research-glance-heading">
+ <div class="strip"><div class="wrap strip-in">
+  <h2 id="research-glance-heading" class="eyebrow">My research at a glance</h2>
+  <div><b>Doctor</b><span>Sexual health and HIV medicine</span></div>
+  <div><b>Designer</b><span>PhD in Design</span></div>
+  <div><b>Research approach</b><span>Research through Design; visual prototyping</span></div>
+  <div><b>Contributions</b><span>Longitudinal narrative coherence</span><span>EHR interface design framework</span></div>
+ </div></div>
+ <div class="wrap glance-detail">
+  <div class="glance-block">
+   <h3>The challenge</h3>
+   <p>Contemporary EHR interfaces are profoundly mis-specified at the level of design: they focus on what clinicians do rather than how they think.</p>
+  </div>
+  <div class="glance-block">
+   <h3>The principal contribution</h3>
+   <div><p>The principal contribution of this research is longitudinal narrative coherence:</p>
+   <blockquote class="def">“The capacity of an interface to sustain understanding of a patient’s evolving story across time, data sources and clinical authorship, without compensatory mental reconstruction.”</blockquote></div>
+  </div>
+  <div class="glance-block">
+   <h3>The operational contribution</h3>
+   <p>A design framework for clinical sense-making in EHR interfaces, providing a transdisciplinary language that connects clinical practice with those who design, build, buy and evaluate EHR systems.</p>
+  </div>
  </div>
 </section>
 
