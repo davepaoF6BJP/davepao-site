@@ -30,7 +30,11 @@
 #collaborate .aud p{font-size:16.5px;line-height:1.5}
 .research-glance .strip-in{grid-template-columns:repeat(4,max-content)!important;justify-content:space-between;column-gap:12px;row-gap:18px}
 .research-glance .strip-in h2{grid-column:1/-1;margin:0;color:var(--rust-on-navy);font:600 13px/1.35 Inter,system-ui,sans-serif}
-.research-glance .strip span{display:block;white-space:normal}
+.research-glance .strip b{font-size:20.25px}
+.research-glance .strip span{display:block;white-space:normal;font-size:16.65px}
+#collaborate > .wrap > .sub{max-width:none}
+.glance-compact-break{display:none}
+@media(min-width:861px) and (max-width:902px){.glance-compact-break{display:inline}}
 .glance-detail{padding-top:32px;padding-bottom:32px}
 .glance-block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px;padding:26px 0}
 .glance-block+.glance-block{border-top:1px solid var(--line)}
@@ -63,10 +67,10 @@
 <section id="idea" class="research-glance" aria-labelledby="research-glance-heading">
  <div class="strip"><div class="wrap strip-in">
   <h2 id="research-glance-heading" class="eyebrow">My research at a glance</h2>
-  <div><b>Doctor</b><span>Sexual health and HIV medicine</span></div>
+  <div><b>Doctor</b><span>Sexual health and<br class="glance-compact-break"> HIV medicine</span></div>
   <div><b>Designer</b><span>PhD in Design</span></div>
-  <div><b>Research approach</b><span>Research through Design;</span><span>visual prototyping</span></div>
-  <div><b>Contributions</b><span>Longitudinal narrative coherence;</span><span>EHR interface design framework</span></div>
+  <div><b>Research approach</b><span>Research through Design</span><span>Data visualisation</span><span>Interactive prototyping</span></div>
+  <div><b>Contributions</b><span>Clinical sense-making</span><span>Longitudinal narrative coherence</span><span>EHR interface design framework</span></div>
  </div></div>
  <div class="dark-beige-band"><div class="wrap glance-detail">
   <div class="glance-block">
@@ -98,7 +102,7 @@
 
 <section id="collaborate" class="collab"><div class="wrap">
  <p class="eyebrow">Work with me</p><h2>I love to collaborate</h2>
- <p class="sub">If you build, buy, design, use, govern or research EHRs, this framework gives us a shared language.</p>
+ <p class="sub">If you build, buy, design, use, govern or research EHRs, this EHR design framework gives us a shared language.</p>
  <div class="aud">
   <article><h3>EHR vendors</h3><p>Test the EHR design framework against your interface and roadmap.</p></article>
   <article><h3>EHR designers</h3><p>Design EHR interfaces around how clinicians make sense of patient data.</p></article>
