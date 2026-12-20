@@ -25,7 +25,7 @@
 .research-glance{padding:0}
 .dark-beige-band{background:var(--band)}
 #roadmap{background:var(--paper)}
-.research-glance .strip-in{grid-template-columns:repeat(4,minmax(0,1fr))!important;justify-content:normal;row-gap:18px}
+.research-glance .strip-in{grid-template-columns:repeat(4,max-content)!important;justify-content:space-between;column-gap:12px;row-gap:18px}
 .research-glance .strip-in h2{grid-column:1/-1;margin:0;color:var(--rust-on-navy);font:600 13px/1.35 Inter,system-ui,sans-serif}
 .research-glance .strip span{display:block;white-space:normal}
 .glance-detail{padding-top:32px;padding-bottom:32px}
@@ -34,7 +34,7 @@
 .glance-block h3{font-size:22px}
 .glance-block p{margin:0;max-width:65ch}
 .glance-block .def{margin:14px 0 0;padding:4px 0 4px 20px;font:italic 400 18.5px/1.45 "Source Serif 4",Georgia,serif;max-width:60ch}
-@media(max-width:860px){.research-glance .strip-in{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:860px){.research-glance .strip-in{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:24px}}
 @media(max-width:680px){.glance-detail{padding-top:14px;padding-bottom:14px}.glance-block{grid-template-columns:1fr;gap:10px;padding:22px 0}}
 @media(max-width:560px){.research-glance .strip-in{grid-template-columns:minmax(0,1fr)!important;row-gap:20px}.research-glance{scroll-margin-top:99px}.nav nav{gap:clamp(9px,4vw,16px)}}
 </style></head>
@@ -92,10 +92,10 @@
  <p class="eyebrow">Work with me</p><h2>I love to collaborate</h2>
  <p class="sub">If you build, buy, design, use or govern EHRs, I would like to hear from you.</p>
  <div class="aud">
-  <article><h3>EHR vendors</h3><p>Test the framework against your interface and roadmap.</p></article>
+  <article><h3>EHR vendors</h3><p>Test the EHR design framework against your interface and roadmap.</p></article>
   <article><h3>EHR designers</h3><p>A shared language for how clinicians make sense of patient data.</p></article>
-  <article><h3>Clinicians</h3><p>Join the community shaping how records should support your thinking.</p></article>
-  <article><h3>Procurement teams</h3><p>Questions to ask about EHR usability before you buy.</p></article>
+  <article><h3>Clinicians</h3><p>Use the framework to make your voice heard&mdash;and get the EHR interface you deserve.</p></article>
+  <article><h3>Procurement teams</h3><p>Understand what clinicians want from their EHR before committing.</p></article>
   <article><h3>Royal colleges and the NHS</h3><p>Evidence and a framework for guidance on EHR design.</p></article>
   <article><h3>Academics</h3><p>Extend this work across design, visualisation and clinical practice.</p></article>
  </div>
